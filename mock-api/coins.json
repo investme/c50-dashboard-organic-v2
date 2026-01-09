@@ -1,0 +1,22 @@
+[
+  {
+    "name": "BTC",
+    "value": 30
+  },
+  {
+    "name": "ETH",
+    "value": 25
+  },
+  {
+    "name": "DeFi",
+    "value": 20
+  },
+  {
+    "name": "AI Tokens",
+    "value": 15
+  },
+  {
+    "name": "Other",
+    "value": 10
+  }
+]

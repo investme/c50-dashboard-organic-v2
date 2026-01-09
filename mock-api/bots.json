@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Yield Farming Bot",
+    "status": "Active",
+    "apr": "8.5%"
+  },
+  {
+    "id": 2,
+    "name": "Arbitrage Bot",
+    "status": "Active",
+    "apr": "12%"
+  },
+  {
+    "id": 3,
+    "name": "Covered Call Bot",
+    "status": "Paused",
+    "apr": "6.2%"
+  }
+]

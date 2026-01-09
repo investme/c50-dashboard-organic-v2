@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Add SOL to Index",
+    "yes": 72,
+    "no": 28,
+    "ends": "2025-10-20"
+  },
+  {
+    "id": 2,
+    "title": "Drop ADA from Index",
+    "yes": 54,
+    "no": 46,
+    "ends": "Closed"
+  }
+]
